@@ -31,8 +31,8 @@ Open the link on your iPhone or iPad and add the shortcut to Apple Shortcuts.
 
 You can also share a shortcut file to Branch Map from the share sheet. Larger shortcuts may take a little longer to analyze. Review any findings in the Shortcuts editor to decide what needs to change.
 
-## About SurfKraken
+## About 🐙SurfKraken
 
-Created by SurfKraken.
+Created by 🐙SurfKraken.
 
 [See more shortcuts on GitHub](https://github.com/surfkraken)
